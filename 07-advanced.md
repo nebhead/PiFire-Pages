@@ -39,6 +39,20 @@ PiFire offers a basic API to adjust settings or to control the system over the a
 
 There are two levels of API commands that are available.  High level API commands such as Get, Set and Cmd are provided as a very simple interface to interact with the PiFire system.  These have simple to access commands that can be executed with a URL directly.  Low level API commands are provided to allow power users to directly manipulate settings/configuration/control on the system either with specific changes or in bulk writes & reads.  
 
+#### Mobile API v2
+
+PiFire v1.11.0 adds a mobile API under `/mobile/v2` for HTTP-based app clients.  The API returns a JSON envelope containing `ok`, optional `data`, and an error `code`/`message` when appropriate.  Cross-origin browser requests are rejected.
+
+* `GET /mobile/v2/hello` - Reports API version, server UUID and version/build information, and capabilities.
+* `GET /mobile/v2/data/{settings,dash,pellets,events,info,manual,recipes}` - Returns app data.
+* `GET /mobile/v2/stream` - Streams server-sent events for live app updates.
+* `POST /mobile/v2/action/{action}/{type}` - Performs supported app actions such as settings/control updates, timer changes, pellet operations, recipes, probe updates, notifications, units, and server administration.
+* `POST /mobile/v2/push/devices` - Registers an app push key, relay URL, and device details.
+* `GET /mobile/v2/push/devices` - Lists registered push devices.
+* `DELETE /mobile/v2/push/devices/{device_id}` - Removes a registered push device.
+
+Mobile API v2 is additive; the existing Socket.IO mobile transport remains available for backward compatibility.
+
 #### High Level API Commands
 
 High Level API commands were introduced in v1.7.0 of PiFire.  High Level API commands can be executed with only the URL.  These commands can be called via POST or GET.  Commands will always return the basic structure in the format below: 

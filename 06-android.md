@@ -41,3 +41,5 @@ _There are currently two versions that can be downloaded:_
 * _Github NonFirebase – This version does not support mobile push notifications in the Android app. Pushbullet, Pushover, IFTTT, etc are still supported by the server but PiFire Android will not receive push notifications directly. This version does not require Google play services installed._
 
 _There is also one more version that can be self compiled in case anyone wants to do that. It should be straight forward. Just download the source and import the project to Android Studio. There usually will be a few prompts to download an NDK and/or SDK. This option would require some additional work for push notifications as it does not include all the needed Google play files or server links._
+
+Starting with PiFire v1.11.0, the server provides a mobile API v2 using HTTP and server-sent events.  It works alongside the existing Socket.IO API for compatibility with older app releases.  The Android app can register with the PiFire server for push notifications, with a device-specific push key stored on the PiFire server and no Firebase credentials required in the app build described above.

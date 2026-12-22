@@ -163,6 +163,8 @@ For relays, you'll need to select that the trigger level should be used for your
 {: .note }
 > Many of the standard mechanical relay modules on the market will be active low.  However for Solid State Relays you may find that there are both active low and active high triggered relays available, so you'll want to make sure you check this and set this accordingly.
 
+For v1.11.0, the 4.x.x PCB relay configuration defaults to active HIGH to match the behavior of the v1.x.x relay boards.  Verify the Relay Type setting during installation or in the Configuration Wizard if you are using a different relay board.
+
 On some PCB's, you may be able to select whether you have a DC (PWM) or AC Fan.  
 
 Depending on what PCB is selected you may be able to select Standalone.  Standalone denotes whether PiFire operates solely on it's own or if there is an OEM controller on the grill as well.  Basically, this option will watch the selector switch to see if the user has PiFire selected to operate the grill or has the OEM controller selected.  
@@ -189,6 +191,13 @@ When adding a new device, click the plus icon in this section, then select the d
 Beginning with the v1.9.0 release, certain Bluetooth food probes are supported (including Inkbird iBBQ and Meater/Meater Plus).  Select to add a Probe Input Device with the green plus button, then select your Bluetooth device from the list.
 
 Once selected, you can either enter the Hardware ID if you know it, or scan for the device.  For Meater Devices, you may need to remove the device from the block to see the correct Hardware ID. 
+
+In v1.11.0, Bleak-based alternate modules are available for Inkbird iBBQ/iBBQ/XBBQ, Meater/Meater Pro, and Weber iGrill devices (mini, mini v2, v2, v202, and v3).  These modules replace the legacy Bluepy implementation for users who select the `(Bleak Alt)` probe type.  Bleak is maintained separately from PiFire and does not require the legacy OS-level Bluepy permissions.
+
+ThermoMaven G1, G2, G4, P1, P2, and P4 thermometers are also supported as an experimental cloud-connected probe device.  The ThermoMaven base station must be connected to Wi-Fi and paired to the ThermoMaven account used during setup.  PiFire requires internet access, and this module uses the unofficial ThermoMaven app API.  Enter the account email, password, and two-letter country code in the wizard.  The MEAT (tip) and AMBIENT ports are available for food/grill probes, along with five AREA zone ports.
+
+{: .warning }
+> ThermoMaven support is experimental.  Readings become unavailable when the device or PiFire loses network access, and the integration may stop working if ThermoMaven changes its cloud service.  `cryptography==50.0.1` does not provide an ARMv6 wheel, so this module may not install on the original Pi Zero/Pi Zero W; use an ARMv7 or 64-bit Raspberry Pi platform.
 
 ![Wizard Probe Bluetooth Scan](img/webui/Wizard-02-Probes-Device-Bluetooth.png)
 

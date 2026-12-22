@@ -57,6 +57,7 @@ What I did keep from dborello's project was the PID controller which was the hea
 * Cook Timer - Moved to the Top Bar for Easy Access
 * Notifications (Grill / Food Probes / Timer)
 	* Supports Apprise, IFTTT, Pushover, and Pushbullet Notification Services and now MQTT!
+	* PiFire Android app push notifications are available through the v2 mobile API.
 * Smoke Plus Feature to deliver more smoke during Smoke / Hold modes
 * Safety settings to prevent over-temp, startup failure, or firepot flameout (and overload)
 * Save temperature history for all probes / set points to a cook file that can be updated with images, notes, and even downloaded to your devices.
@@ -67,6 +68,11 @@ What I did keep from dborello's project was the PID controller which was the hea
 * Socket IO for Android Application Support _(GitHub User [@weberbox](https://github.com/weberbox) has made a Android client app under development here: [https://github.com/weberbox/PiFire-Android](https://github.com/weberbox/PiFire-Android))_ 
 * Recipes / Recipe Mode - Integrated recipe creation and a new mode for developing a recipe 'program' that will control the grill for you and follow the recipe that was programmed.  
 * Lid open detection during hold mode to pause the controller and prevent overshoots.  
+* v1.11.0 additions
+	* ThermoMaven G1, G2, G4, P1, P2, and P4 WiFi thermometers using the ThermoMaven cloud.
+	* Bleak-based alternatives for iBBQ/Inkbird, Meater, and Weber iGrill Bluetooth probes.
+	* Rotary encoder input support for DSI touch displays.
+	* Dashboard gauges show dashes instead of temperatures while stopped, and ETA calculations can be disabled in Global Dashboard Settings.
 * ...And much more!  
 
 ### Screenshots & Videos

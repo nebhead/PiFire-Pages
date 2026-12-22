@@ -100,6 +100,8 @@ Starting with v1.9.0, the cog icon in the probe card will open a new dialog box 
 
 The settings page has several card sections that can modify the settings/behavior of PiFire.  
 
+As of v1.11.0, the Settings page is organized into more clearly named sections: **Frontend Settings**, **Operations**, and **Probe Settings**.  **Work Mode Settings** is now named **Controller Settings**, to better describe its role in configuring Hold mode control.
+
 **Probe Settings & Probe Profile Editor** - In the Probe Settings you can select the probe profiles that you want to use for the different attached probes.  By default, I've included profiles for the probes that I have on hand at home and have been able to find coefficients for from various forums (Heatermeter / Skyperry).  In this card you can also change the display names of each of the probes from the existing names.  
 
 ![Settings](/img/webui/PiFire-Settings-Probes.png)
@@ -150,6 +152,8 @@ Lid Open Auto-Detection will detect if the lid was opened on the grill and will 
 ![Settings](/img/webui/PiFire-Settings-StartupShutdown.png)
 
 **Dashboard** - This section allows you to select from available dashboard themes if available.  
+
+The Global Dashboard Settings section also includes **Enable ETA Calculations**.  It is enabled by default; disable it if you do not want estimated time-to-target calculations or buttons shown on the dashboard.  When the grill is stopped, the Default and Basic dashboards show dashes on temperature gauges instead of displaying stale temperatures.
 
 ![Settings](/img/webui/PiFire-Settings-Dashboard.png)
 

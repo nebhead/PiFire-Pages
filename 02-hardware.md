@@ -24,9 +24,9 @@ The fastest way to get up and running is to utilize one of the PCB designs. Ther
   * _Handy BOM List for the above PCB: [https://github.com/nebhead/PiFire/files/9720705/PiFire-PWM-1.2-2022-BOM.xlsx](https://github.com/nebhead/PiFire/files/9720705/PiFire-PWM-1.2-2022-BOM.xlsx)_
 
 * **3.0.x, 2.0.x PCBs** - Legacy PCB designs to be used with Raspberry Pi Zero W / 2W models.  These PCB designs are no longer recommended, but are still perfectly usable.
-  * _[Link to Appendix-A: Legacy Hardware](https://nebhead.github.io/PiFire-Pages/appendix-a)_
+  * _[Link to Appendix-A: Legacy Hardware](https://docs.pifire.io/appendix-a)_
 
-* **Custom Build** - For the brave and curious, there is always the option to build your own from scratch as well, without using a PCB, which is described in [Appendix-A: Legacy Hardware](https://nebhead.github.io/PiFire-Pages/appendix-a).  
+* **Custom Build** - For the brave and curious, there is always the option to build your own from scratch as well, without using a PCB, which is described in [Appendix-A: Legacy Hardware](https://docs.pifire.io/appendix-a).
 
 ### 4.x.x PCB Details
 
@@ -129,7 +129,7 @@ PiFire doesn't require a display to be attached, but it is a nice addition to ha
 * **ST7789 Based Display** - Again, many revisions of this are available from many different sources. Both a 240x240 and 320x240 screen resolution is currently supported. **Also note that there are 'V' variants of the display which aren't officially supported. However, there is an experimental library that you can try, which is available in the configuration wizard options.**  
   * [Amazon Link](https://www.amazon.com/gp/product/B07MH93747)
 
-* **DSI Touch Display** - Since the v1.7.0 release of PiFire, a DSI Touch based display has been introduced for the Raspberry Pi full sized board.  Note that DSI is not supported by the Pi Zero or Pi Zero 2 boards.  Note that performance may be slow when using this display due to the system requirements for displaying full screen graphics.  
+* **DSI Touch Display** - Since the v1.7.0 release of PiFire, a DSI Touch based display has been introduced for the Raspberry Pi full sized board.  Starting with v1.11.0, the DSI display also supports a rotary encoder for physical input.  Note that DSI is not supported by the Pi Zero or Pi Zero 2 boards.  Note that performance may be slow when using this display due to the system requirements for displaying full screen graphics.
   * [Amazon Link](https://www.amazon.com/gp/product/B0B455LDKH)
 
 ### Physical Input
